@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>lijunfa — Portfolio</title>
+</head>
+<body>
+
+  <div class="custom-cursor"></div>
+
+  <!-- 네비게이션 -->
+  <nav id="navbar">
+    <div class="logo">lijunfa</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- 히어로 -->
+  <header id="hero">
+    <div class="hero-inner">
+      <p class="hero-sub fade-up">Hello, I'm</p>
+      <h1 class="fade-up delay-1">lijunfa</h1>
+      <p class="hero-desc fade-up delay-2">여행 · 음식 · 게임 · 소중한 사람들<br>일상의 모든 순간을 담았습니다.</p>
+      <a href="#projects" class="hero-btn fade-up delay-3">프로젝트 보기 ↓</a>
+    </div>
+    <div class="hero-scroll-hint">scroll</div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <div class="about-inner">
+      <div class="about-img-wrap reveal">
+        <img src="images/profile.jpg" alt="프로필 사진">
+      </div>
+      <div class="about-text reveal">
+        <span class="label">About Me</span>
+        <h2>안녕하세요,<br>lijunfa입니다.</h2>
+        <p>저의 취미는 여행과 각지의 음식을 맛보는 것입니다.<br>
+        새로운 장소와 문화를 탐험하는 것을 즐기며,<br>
+        소중한 사람들과의 순간을 소중히 기록합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="projects-header reveal">
+      <span class="label">Selected Work</span>
+      <h2>프로젝트</h2>
+    </div>
+    <ul id="project-list"></ul>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact">
+    <div class="contact-inner reveal">
+      <span class="label">Contact</span>
+      <h2>함께 이야기를<br>나눠요</h2>
+      <a href="mailto:email@university.ac.kr" class="contact-btn">이메일 보내기 →</a>
+    </div>
+    <p class="copyright">© 2026 lijunfa. All rights reserved.</p>
+  </footer>
+
+  <a href="#hero" class="back-to-top-btn">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
